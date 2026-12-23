@@ -1,0 +1,17 @@
+Local run on 2026-12-23 with Python 3.9.6 (both scripts exited 0).
+
+$ python3 simplex_interpolation_checks.py
+ell=2: dimensions 1,2,3 passed; max nodes=6, max cleared coefficient bits=4
+ell=3: dimensions 1,2,3 passed; max nodes=10, max cleared coefficient bits=8
+ell=4: dimensions 1,2,3 passed; max nodes=15, max cleared coefficient bits=12
+ell=5: dimensions 1,2,3 passed; max nodes=21, max cleared coefficient bits=15
+ell=6: dimensions 1,2,3 passed; max nodes=28, max cleared coefficient bits=19
+ell=7: dimensions 1,2,3 passed; max nodes=36, max cleared coefficient bits=23
+ell=8: dimensions 1,2,3 passed; max nodes=45, max cleared coefficient bits=28
+ell=13: dimensions 1,2,3 passed; max nodes=105, max cleared coefficient bits=51
+
+$ python3 projection_sz_checks.py
+Finite-set projection bound: exhaustive polynomial/support pairs [16368, 372736, 261888] total 650992
+Parallelepiped and reduction checks: 13
+Random, boundary, and product-support checks: 303
+All exact projection Schwartz--Zippel checks passed.
