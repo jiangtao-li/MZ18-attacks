@@ -38,6 +38,6 @@ Every step is checked from public data, and the recovered primes are verified by
 
 This local bundle contains:
 
-- [`paper/mz18-full-mps.pdf`](paper/mz18-full-mps.pdf): the full manuscript.
+- [`paper/mz18-full.pdf`](paper/mz18-full.pdf): the full manuscript.
 - [`public-algebra-checks/`](public-algebra-checks/): two standalone exact-arithmetic checks for simplex interpolation and a finite-set projection bound. This is a selected subset of the manuscript's verification code.
 
